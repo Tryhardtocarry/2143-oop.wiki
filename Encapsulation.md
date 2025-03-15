@@ -1,5 +1,16 @@
-// Encapsulation is an OOP principle that restricts direct access to certain components of an object.
-It is achieved by hiding data using private and exposing only the necessary parts through public methods.
+
+
+## **Definition**
+Encapsulation is an OOP principle that restricts direct access to certain components of an object.  
+It is achieved by **hiding data** using `private` and exposing only the necessary parts through public methods.
+
+In **video games**, encapsulation is used to **protect game mechanics** by restricting access to internal data, such as a player's health, experience points, or inventory.
+
+---
+
+```cpp
+#include <iostream>
+using namespace std;
 
 class Player {
 private:
@@ -13,16 +24,4 @@ public:
         health = maxHP; // Player starts with full health
     }
 
-    // Public method to deal damage
-    void takeDamage(int damage) {
-        if (damage > 0) {
-            health -= damage;
-            if (health < 0) {
-                health = 0; // Prevent negative health
-            }
-            cout << "Player took " << damage << " damage. Health: " << health << "/" << maxHealth << endl;
-        } else {
-            cout << "Invalid damage value!" << endl;
-        }
-    }
-
+    
