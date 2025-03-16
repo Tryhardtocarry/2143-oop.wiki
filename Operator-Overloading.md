@@ -6,7 +6,7 @@ This makes objects behave like built-in types, improving code readability.
 
 ---
 
-## **🕹️ Example: Overloading the `++` Operator (Increment)**
+## ** Example: Overloading the `++` Operator (Increment)**
 ```cpp
 #include <iostream>
 using namespace std;
