@@ -1,4 +1,4 @@
-# 📌 Constructors and Destructors in C++
+Constructors and Destructors in C++
 
 ## **Definition**
 - Constructor is a special method that is automatically called when an object is created.
